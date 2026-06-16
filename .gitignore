@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+
+# CBK source PDFs and derived corpus — provenance/copyright, keep local
+data/raw/
+data/processed/
+
+# Vector store (rebuildable from corpus)
+data/chroma/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

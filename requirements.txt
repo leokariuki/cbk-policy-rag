@@ -1,0 +1,9 @@
+# Core RAG stack — all free; only Groq calls a remote API (free tier)
+sentence-transformers>=3.0   # local embeddings + cross-encoder reranker (M5)
+chromadb>=0.5                 # local vector store
+pdfplumber>=0.11             # PDF text extraction with page numbers
+rank-bm25>=0.2               # keyword/sparse retrieval for hybrid (M5)
+groq>=0.11                   # generation + LLM-as-judge (free tier)
+python-dotenv>=1.0           # load .env
+requests>=2.32               # download PDFs from manifest
+pandas>=2.2                  # manifest + eval set handling
