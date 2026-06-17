@@ -8,11 +8,12 @@ not a nicety — it's what makes faithfulness measurable and the system trustwor
 from __future__ import annotations
 
 import os
+import time
 
 from dotenv import load_dotenv
 from groq import Groq
 
-from config import GROQ_MODEL
+from config import GROQ_CALL_DELAY, GROQ_MODEL
 from src.retrieve import Chunk
 
 load_dotenv()
@@ -58,6 +59,7 @@ def generate(query: str, chunks: list[Chunk]) -> str:
     passages = _format_passages(chunks)
     user_message = f"Passages:\n\n{passages}\n\nQuestion: {query}"
 
+    time.sleep(GROQ_CALL_DELAY)
     response = _get_client().chat.completions.create(
         model=GROQ_MODEL,
         messages=[

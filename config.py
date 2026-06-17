@@ -26,5 +26,10 @@ EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"  # small, fast, local
 RETRIEVE_K = 5             # how many chunks to retrieve per query
 
 # --- Generation + judge (M4+) --------------------------------------------
-GROQ_MODEL = "llama-3.3-70b-versatile"  # generation
-JUDGE_MODEL = "llama-3.3-70b-versatile"  # LLM-as-judge for faithfulness
+# llama-3.1-8b-instant: 500k TPD on free tier vs 100k for 70b — better for eval loops.
+# Quality is slightly lower but sufficient for citation-grounded generation and judging.
+GROQ_MODEL = "llama-3.1-8b-instant"
+JUDGE_MODEL = "llama-3.1-8b-instant"
+
+# Seconds to sleep between consecutive Groq calls to stay under 6k TPM free-tier limit.
+GROQ_CALL_DELAY = 1.0

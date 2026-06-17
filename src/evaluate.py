@@ -23,12 +23,13 @@ faithfulness held steady; no regressions."
 from __future__ import annotations
 
 import os
+import time
 from dataclasses import dataclass, field
 
 from dotenv import load_dotenv
 from groq import Groq
 
-from config import JUDGE_MODEL, RETRIEVE_K
+from config import GROQ_CALL_DELAY, JUDGE_MODEL, RETRIEVE_K
 from src.generate import generate
 from src.retrieve import Chunk, retrieve
 
@@ -75,6 +76,7 @@ def judge_faithfulness(query: str, answer: str, chunks: list[Chunk]) -> tuple[in
         f"Answer to judge:\n{answer}"
     )
     try:
+        time.sleep(GROQ_CALL_DELAY)
         resp = _get_judge().chat.completions.create(
             model=JUDGE_MODEL,
             messages=[

@@ -1,0 +1,280 @@
+{
+  "label": "hybrid",
+  "k": 5,
+  "n": 30,
+  "recall_at_k": 0.7667,
+  "mrr": 0.6456,
+  "avg_faithfulness": 4.0667,
+  "per_query": [
+    {
+      "question": "What did the MPC decide to do with the Central Bank Rate at the February 2024 meeting?",
+      "hit_rank": null,
+      "recall": 0,
+      "reciprocal_rank": 0.0,
+      "faithfulness_score": 1,
+      "faithfulness_reason": "The answer ignores the provided passages, which contain information about the MPC's decisions, including the February 2024 meeting.",
+      "answer": "Not found in the provided sources."
+    },
+    {
+      "question": "What was Kenya's overall inflation rate in January 2024?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases a claim from passage [1] and does not include any unsupported details.",
+      "answer": "Kenya's overall inflation increased to 6.9 percent in January 2024 from 6.6 percent in December 2023 [1]."
+    },
+    {
+      "question": "What was food inflation in Kenya in January 2024?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly quotes the passage and provides no unsupported information.",
+      "answer": "Food inflation in Kenya increased to 7.9 percent in January 2024 from 7.7 percent in December 2023 [1]."
+    },
+    {
+      "question": "What was fuel inflation in Kenya in January 2024?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer is a direct paraphrase of passage [1], which provides the exact information about fuel inflation in January 2024.",
+      "answer": "Fuel inflation rose to 14.3 percent in January 2024 from 13.7 percent in December 2023, largely due to higher electricity tariffs [1]."
+    },
+    {
+      "question": "What was Kenya's real GDP growth estimate for 2023 as stated in the February 2024 MPC press release?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1], which states that real GDP growth is estimated at 5.6 percent in 2023 from 4.8 percent in 2022.",
+      "answer": "According to passage [1], Kenya's real GDP growth is estimated at 5.6 percent in 2023 from 4.8 percent in 2022."
+    },
+    {
+      "question": "What were CBK's foreign exchange reserves at the time of the February 2024 MPC meeting?",
+      "hit_rank": null,
+      "recall": 0,
+      "reciprocal_rank": 0.0,
+      "faithfulness_score": 1,
+      "faithfulness_reason": "The answer directly states that the information is not found in the provided sources, which is not faithful to the passages that do contain relevant information about the CBK's foreign exchange reserves.",
+      "answer": "Not found in the provided sources."
+    },
+    {
+      "question": "What was Kenya's current account deficit as a percentage of GDP in 2023?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly supports the claim from both passages [1] and [2] without any unsupported additions.",
+      "answer": "The current account deficit is estimated at 3.9 percent of GDP in 2023 from [1] and 3.9 percent of GDP in 2023 from [2]."
+    },
+    {
+      "question": "What was the ratio of gross non-performing loans to gross loans in December 2023?",
+      "hit_rank": null,
+      "recall": 0,
+      "reciprocal_rank": 0.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly supports the claim in passage [2] with the exact percentage.",
+      "answer": "The ratio of gross non-performing loans to gross loans in December 2023 was 15.6 percent [2]."
+    },
+    {
+      "question": "By how much did Kenya's remittances increase in 2023 and what was the total?",
+      "hit_rank": 4,
+      "recall": 1,
+      "reciprocal_rank": 0.25,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly quotes the passage and provides the exact figures mentioned in the source.",
+      "answer": "Kenya's remittances increased by 4.0 percent to USD 4,190 million in 2023 from USD 4,028 million in 2022 [4]."
+    },
+    {
+      "question": "By how much did tourist arrivals in Kenya improve in 2023 compared to 2022?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases the provided passage [1] without any unsupported additions.",
+      "answer": "Tourist arrivals improved by 30.7 percent in 2023 compared to 2022, and were 19.3 percent higher in December 2023 compared to December 2022 [1]."
+    },
+    {
+      "question": "What CBR decision was made at the April 2025 MPC meeting?",
+      "hit_rank": null,
+      "recall": 0,
+      "reciprocal_rank": 0.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1], which explicitly states the MPC reduced the CBR by 75 basis points to 10.00 percent at the April 2025 meeting.",
+      "answer": "The MPC reduced the Central Bank Rate (CBR) by 75 basis points to 10.00 percent at the April 2025 meeting [1]."
+    },
+    {
+      "question": "What was Kenya's overall inflation rate in March 2025?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1] and provides the exact inflation rate for March 2025.",
+      "answer": "Kenya's overall inflation stood at 3.6 percent in March 2025 [1]."
+    },
+    {
+      "question": "What change did the MPC approve to the interest rate corridor in April 2025?",
+      "hit_rank": 3,
+      "recall": 1,
+      "reciprocal_rank": 0.3333,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [3], which explicitly states the MPC approved the narrowing of the interest rate corridor in April 2025.",
+      "answer": "The MPC approved the narrowing of the width of the interest rate corridor around the CBR from the current ±150 basis points to ±75 basis points in April 2025 [3]."
+    },
+    {
+      "question": "What was Kenya's real GDP growth estimate for 2024 as stated in the April 2025 MPC press release?",
+      "hit_rank": 4,
+      "recall": 1,
+      "reciprocal_rank": 0.25,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly states that the information is not found in the provided sources, which is a faithful response to the question.",
+      "answer": "Not found in the provided sources."
+    },
+    {
+      "question": "What was the current account deficit in the 12 months to February 2025?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly quotes the passage and provides the exact information requested.",
+      "answer": "The current account deficit narrowed to 3.1 percent of GDP in the 12 months to February 2025 [1]."
+    },
+    {
+      "question": "What was the average commercial bank lending rate in March 2025?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1] and provides the exact information requested.",
+      "answer": "The average commercial bank lending rate declined to 15.8 percent in March 2025, from 16.4 percent in February and 17.2 percent in November 2024 [1]."
+    },
+    {
+      "question": "What CBR decision was made at the December 2025 MPC meeting?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1] without any unsupported additions.",
+      "answer": "The Monetary Policy Committee (MPC) decided to lower the Central Bank Rate (CBR) by 25 basis points to 9.00 percent from 9.25 percent during its meeting held on December 9, 2025 [1]."
+    },
+    {
+      "question": "What was Kenya's overall inflation in November 2025?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1], which explicitly states the inflation rate for November 2025.",
+      "answer": "Kenya's overall inflation declined to 4.5 percent in November 2025 from 4.6 percent in October [1]."
+    },
+    {
+      "question": "What were CBK's foreign exchange reserves at the time of the December 2025 MPC meeting?",
+      "hit_rank": null,
+      "recall": 0,
+      "reciprocal_rank": 0.0,
+      "faithfulness_score": 1,
+      "faithfulness_reason": "The answer directly states that the information is not found in the provided sources, which is not faithful to the passages that do contain information about CBK's foreign exchange reserves.",
+      "answer": "Not found in the provided sources."
+    },
+    {
+      "question": "What was Kenya's real GDP growth projection for 2025 per the December 2025 MPC press release?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases the source passage [1], which explicitly states the economy's growth projection for 2025.",
+      "answer": "According to the December 2025 MPC press release [1], the growth of the economy is projected to pick up to 5.2 percent in 2025."
+    },
+    {
+      "question": "What was the NPL ratio at the time of the December 2025 MPC meeting?",
+      "hit_rank": null,
+      "recall": 0,
+      "reciprocal_rank": 0.0,
+      "faithfulness_score": 1,
+      "faithfulness_reason": "The answer directly states that the information is not found in the provided sources, which is a clear indication of unfaithfulness to the passages.",
+      "answer": "Not found in the provided sources."
+    },
+    {
+      "question": "How many commercial banks were operating in Kenya as at December 31, 2023?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 1,
+      "faithfulness_reason": "The answer ignores the information in [4] that directly states the total number of commercial banks operating in Kenya as at December 31, 2023, is 39, and instead incorrectly calculates it as 39.",
+      "answer": "According to [4], there were 20 operating local private commercial banks and 2 operating local public commercial banks, which makes a total of 22 commercial banks. However, it also mentions that a total of 17 operating commercial banks were foreign owned. Therefore, the total number of commercial banks operating in Kenya as at December 31, 2023, is 22 (local) + 17 (foreign) = 39."
+    },
+    {
+      "question": "What were total net assets in Kenya's banking sector at December 31, 2023?",
+      "hit_rank": 3,
+      "recall": 1,
+      "reciprocal_rank": 0.3333,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly quotes the source passage [3] Bank Supervision Annual Report 2023, p. 17, which supports the claim.",
+      "answer": "According to [3] Bank Supervision Annual Report 2023, p. 17, the total net assets in the banking sector stood at Ksh.7.7 trillion as at December 31, 2023."
+    },
+    {
+      "question": "By how much did customer deposits in Kenya's banking sector grow in 2023?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1], which explicitly states the growth in customer deposits.",
+      "answer": "Customer deposits increased by 18.0 percent from Ksh.5.0 trillion in December 2022, to Ksh.5.9 trillion in December 2023 [1]."
+    },
+    {
+      "question": "How many staff did the Bank Supervision Department have as at December 31, 2023?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases the provided passage [1] without any unsupported additions.",
+      "answer": "The Bank Supervision Department had a staff complement of seventy-seven (77) as at December 31, 2023, comprising seventy-one (71) technical staff and six (6) support staff [1]."
+    },
+    {
+      "question": "How many commercial banks were operating in Kenya as at December 31, 2024?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 1,
+      "faithfulness_reason": "The answer ignores the passages and does not attempt to find the information within the provided sources.",
+      "answer": "Not found in the provided sources."
+    },
+    {
+      "question": "What compliance framework deficiency caused Kenya to be placed on the FATF grey list in 2024?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases passage [1], which explicitly states the reason for Kenya's placement on the FATF grey list in 2024.",
+      "answer": "Kenya was placed on the Financial Action Task Force (FATF) grey list in 2024 due to deficiencies in its Anti-Money Laundering, Countering the Financing of Terrorism, and Countering Proliferation Financing (AML/CFT/CPF) framework [1]."
+    },
+    {
+      "question": "What was the NPL ratio in June 2025 per the 56th Monetary Policy Statement?",
+      "hit_rank": 5,
+      "recall": 1,
+      "reciprocal_rank": 0.2,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer is fully faithful as it directly supports the provided passages with no unsupported additions.",
+      "answer": "The ratio of gross non-performing loans (NPLs) to gross loans rose to 17.6 percent in June 2025 [1] and [5]."
+    },
+    {
+      "question": "What was private sector credit growth in June 2025 per the 56th Monetary Policy Statement?",
+      "hit_rank": 1,
+      "recall": 1,
+      "reciprocal_rank": 1.0,
+      "faithfulness_score": 5,
+      "faithfulness_reason": "The answer directly paraphrases the source passage [1] without any unsupported additions.",
+      "answer": "Private sector credit growth recovered, growing by 2.2 percent in June from a contraction of 1.4 percent in December 2024 [1]."
+    },
+    {
+      "question": "What was Kenya's real GDP growth in the first quarter of 2025?",
+      "hit_rank": null,
+      "recall": 0,
+      "reciprocal_rank": 0.0,
+      "faithfulness_score": 1,
+      "faithfulness_reason": "The answer ignores the specific real GDP growth rate for the first quarter of 2025 mentioned in passage [1] as 4.9 percent.",
+      "answer": "According to passage [3], the performance of the Kenyan economy improved in the first quarter of 2025, but the specific real GDP growth rate for that quarter is not mentioned. However, passage [4] provides data on real GDP growth across the main sectors for 2025Q1, which shows that agriculture grew by 6.0 percent, non-agriculture (o/w) grew by 4.6 percent, industry grew by 3.0 percent, and services grew by 5.0 percent."
+    }
+  ]
+}
