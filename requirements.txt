@@ -7,3 +7,4 @@ groq>=0.11                   # generation + LLM-as-judge (free tier)
 python-dotenv>=1.0           # load .env
 requests>=2.32               # download PDFs from manifest
 pandas>=2.2                  # manifest + eval set handling
+streamlit>=1.35              # M6 UI
