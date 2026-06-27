@@ -1,12 +1,14 @@
 # Secrets — never commit
 .env
+.streamlit/secrets.toml
 
-# CBK source PDFs and derived corpus — provenance/copyright, keep local
+# CBK source PDFs — never commit (copyright)
 data/raw/
-data/processed/
 
-# Vector store (rebuildable from corpus)
-data/chroma/
+# Derived corpus files ARE committed so the hosted app can run without downloading PDFs
+# Uncomment the lines below if you want to keep them local-only:
+# data/processed/
+# data/chroma/
 
 # Python
 __pycache__/

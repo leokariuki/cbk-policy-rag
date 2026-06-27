@@ -21,15 +21,26 @@ load_dotenv()
 _client: Groq | None = None
 
 
+def _get_key() -> str:
+    """Read key from .env (local) or Streamlit secrets (cloud deployment)."""
+    key = os.getenv("GROQ_API_KEY")
+    if not key:
+        try:
+            import streamlit as st
+            key = st.secrets.get("GROQ_API_KEY", "")
+        except Exception:
+            pass
+    if not key:
+        raise RuntimeError(
+            "GROQ_API_KEY not set. Add it to .env (local) or Streamlit secrets (cloud)."
+        )
+    return key
+
+
 def _get_client() -> Groq:
     global _client
     if _client is None:
-        key = os.getenv("GROQ_API_KEY")
-        if not key:
-            raise RuntimeError(
-                "GROQ_API_KEY not set. Copy .env.example to .env and add your key."
-            )
-        _client = Groq(api_key=key)
+        _client = Groq(api_key=_get_key())
     return _client
 
 

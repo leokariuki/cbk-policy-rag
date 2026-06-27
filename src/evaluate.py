@@ -41,7 +41,13 @@ _judge_client: Groq | None = None
 def _get_judge() -> Groq:
     global _judge_client
     if _judge_client is None:
-        key = os.getenv("GROQ_API_KEY")
+        key = os.getenv("GROQ_API_KEY", "")
+        if not key:
+            try:
+                import streamlit as st
+                key = st.secrets.get("GROQ_API_KEY", "")
+            except Exception:
+                pass
         if not key:
             raise RuntimeError("GROQ_API_KEY not set.")
         _judge_client = Groq(api_key=key)
