@@ -25,6 +25,7 @@ from __future__ import annotations
 import os
 import time
 from dataclasses import dataclass, field
+from pathlib import Path
 
 from dotenv import load_dotenv
 from groq import Groq
@@ -33,7 +34,7 @@ from config import GROQ_CALL_DELAY, JUDGE_MODEL, RETRIEVE_K
 from src.generate import generate
 from src.retrieve import Chunk, retrieve
 
-load_dotenv()
+load_dotenv(Path(__file__).parent.parent / ".env")
 
 _judge_client: Groq | None = None
 

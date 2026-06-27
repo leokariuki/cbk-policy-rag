@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import os
 import time
+from pathlib import Path
 
 from dotenv import load_dotenv
 from groq import Groq
@@ -16,7 +17,9 @@ from groq import Groq
 from config import GROQ_CALL_DELAY, GROQ_MODEL
 from src.retrieve import Chunk
 
-load_dotenv()
+# Load .env from project root regardless of where Streamlit's CWD is
+_ENV_PATH = Path(__file__).parent.parent / ".env"
+load_dotenv(_ENV_PATH)
 
 _client: Groq | None = None
 
